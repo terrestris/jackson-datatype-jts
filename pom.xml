@@ -35,9 +35,9 @@
 
   <distributionManagement>
     <repository>
-      <id>reposilite-repository-releases</id>
+      <id>reposilite-repository-public-releases</id>
       <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/releases</url>
+      <url>https://maven.terrestris.de/public-releases</url>
     </repository>
   </distributionManagement>
 
