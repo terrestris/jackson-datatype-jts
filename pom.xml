@@ -35,15 +35,10 @@
 
   <distributionManagement>
     <repository>
-      <id>nexus.terrestris.de-releases</id>
-      <name>Nexus Release Repository</name>
-      <url>https://nexus.terrestris.de/repository/misc/</url>
+      <id>reposilite-repository-releases</id>
+      <name>terrestris Maven repository</name>
+      <url>https://maven.terrestris.de/releases</url>
     </repository>
-    <snapshotRepository>
-      <id>nexus.terrestris.de-snapshots</id>
-      <name>Nexus Snapshot Repository</name>
-      <url>https://nexus.terrestris.de/repository/misc/</url>
-    </snapshotRepository>
   </distributionManagement>
 
   <properties>
